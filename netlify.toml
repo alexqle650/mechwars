@@ -1,0 +1,5 @@
+# Mech Wars: Crate Clash is a single self-contained index.html.
+# No build step: publish the repository root as-is.
+[build]
+  command = ""
+  publish = "."
